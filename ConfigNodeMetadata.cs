@@ -15,6 +15,7 @@ namespace Build1.UnityConfig
         [JsonProperty("b")] public bool   AbTestEnabled       { get; private set; }
         [JsonProperty("m")] public string AbTestName          { get; private set; }
         [JsonProperty("g")] public string AbTestGroup         { get; private set; }
+        [JsonProperty("e")] public string AbTestTriggerEvent  { get; private set; }
 
         [JsonIgnore] public DateTime LastChangeDate { get; private set; }
 

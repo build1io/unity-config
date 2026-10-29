@@ -67,6 +67,7 @@ namespace Build1.UnityConfig.Editor.Metadata
             {
                 EGUI.Property(dto, dto.AbTestName, nameof(dto.AbTestName));
                 EGUI.Property(dto, dto.AbTestGroup, nameof(dto.AbTestGroup));
+                EGUI.Property(dto, dto.AbTestTriggerEvent, nameof(dto.AbTestTriggerEvent));
             });
         }
 
