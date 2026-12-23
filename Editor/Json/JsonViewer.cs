@@ -3,7 +3,6 @@
 using Build1.UnityEGUI;
 using Build1.UnityEGUI.Components.Title;
 using Build1.UnityEGUI.Window;
-using UnityEditor.IMGUI.Controls;
 using UnityEngine;
 
 namespace Build1.UnityConfig.Editor.Json
@@ -28,9 +27,6 @@ namespace Build1.UnityConfig.Editor.Json
         private string _title;
         private string _json;
 
-        [SerializeField] private TreeViewState _jsonTreeViewState;
-        // [NonSerialized]  private JsonTreeView  _jsonTree;
-
         /*
          * Public.
          */
@@ -53,8 +49,6 @@ namespace Build1.UnityConfig.Editor.Json
 
         protected override void OnInitialize()
         {
-            _jsonTreeViewState ??= new TreeViewState();
-            // _jsonTree ??= new JsonTreeView(_json, _jsonTreeViewState);
         }
 
         protected override void OnFocusLost()
